@@ -1,0 +1,17 @@
+name = "cf-ai-voice-code-reviewer"
+main = "src/worker.js"
+compatibility_date = "2024-01-01"
+
+[ai]
+binding = "AI"
+
+[[durable_objects.bindings]]
+name = "CHAT_HISTORY"
+class_name = "ChatHistory"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChatHistory"]
+
+[assets]
+directory = "./public"

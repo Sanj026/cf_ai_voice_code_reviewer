@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Code Reviewer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🤖 AI Code Reviewer</h1>
+        <p>Powered by Llama 3.3 · Cloudflare Workers AI</p>
+      </header>
+
+      <div id="chat-box"></div>
+
+      <div class="input-area">
+        <textarea
+          id="user-input"
+          placeholder="Paste code or ask a question... (Enter to send, Shift+Enter for new line)"
+          rows="1"
+        ></textarea>
+        <button id="mic-btn">🎤 Speak</button>
+        <button id="send-btn">Send</button>
+      </div>
+
+      <div style="text-align:center; padding-bottom: 10px;">
+        <button id="clear-btn">Clear Conversation</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
